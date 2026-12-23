@@ -44,6 +44,9 @@ The DHT11 sensor measures the surrounding temperature and humidity and sends the
 
 ## Project Status
 Successfully developed and tested using ESP32, DHT11 sensor and Blynk IoT platform.
+## Project Demonstration
+[Watch Project Working Video]
+(https://drive.google.com/file/d/1YY4MCTBVlosXCkOOuL_KIZAIvy66Piuz/view?usp=drive_link)
 
 ## Author
 Chaitali Avhad

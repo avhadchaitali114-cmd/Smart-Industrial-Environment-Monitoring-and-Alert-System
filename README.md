@@ -116,6 +116,11 @@ The following results were observed:
 
 [Watch Project Working Video](https://drive.google.com/file/d/1YY4MCTBVlosXCkOOuL_KIZAIvy66Piuz/view?usp=drive_link)
 
+##Blynk Dashboard Output
+
+<img width="1080" height="919" alt="image" src="https://github.com/user-attachments/assets/842dd66f-36a9-482e-9343-5ba2bd97aa5e" />
+
+
 ## 12. Applications
 
 - Educational IoT projects
